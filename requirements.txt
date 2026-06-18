@@ -1,0 +1,7 @@
+numpy
+streamlit
+tensorflow
+plotly
+pillow
+pandas
+gdown
